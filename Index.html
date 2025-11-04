@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card Mahasiswa</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <h1 class="title">Profile Card Mahasiswa</h1>
+
+  <div class="container">
+    <div class="form-box">
+      <div class="input-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" placeholder="Masukkan nama">
+      </div>
+
+      <div class="input-group">
+        <label for="npm">NPM</label>
+        <input type="text" id="npm" placeholder="Masukkan NPM">
+      </div>
+
+      <div class="input-group">
+        <label for="jurusan">Jurusan</label>
+        <input type="text" id="jurusan" placeholder="Masukkan jurusan">
+      </div>
+
+      <div class="input-group">
+        <label for="bio">Bio</label>
+        <textarea id="bio" rows="3" placeholder="Tulis bio singkat..."></textarea>
+      </div>
+
+      <div class="input-group">
+        <label for="foto">Foto saya.jpg </label>
+        <input type="url" id="foto" placeholder="Foto saya.jpg">
+      </div>
+    </div>
+
+      <section class="preview-container"></section>
+    <div class="preview-box">
+      <div class="card">
+        <div class="foto">
+          <img id="preview-foto" alt="Foto Profil">
+        </div>
+        <h2 id="preview-nama">Nama Anda</h2>
+        <p id="preview-npm">NPM</p>
+        <p id="preview-jurusan"><strong>Jurusan</strong></p>
+        <p id="preview-bio">Bio singkat akan muncul di sini.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
